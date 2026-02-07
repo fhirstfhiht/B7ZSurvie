@@ -1,0 +1,1830 @@
+{
+  "export": {
+    "filesSelection": [
+      {
+        "path": "config",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\alligator_snapping_turtle_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\anaconda_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\anteater_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\bald_eagle_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\banana_slug_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\bison_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\blobfish_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\blue_jay_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\bone_serpent_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\bunfungus_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\cachalot_whale_beached_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\cachalot_whale_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\caiman_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\capuchin_monkey_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\catfish_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\cave_centipede_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\cockroach_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\comb_jelly_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\cosmaw_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\cosmic_cod_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\crimson_mosquito_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\crocodile_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\crow_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\devils_hole_pupfish_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\dropbear_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\elephant_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\emu_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\endergrade_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\enderiophage_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\farseer.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\flutter_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\flying_fish_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\fly_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\frilled_shark_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\froststalker_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\gazelle_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\gelada_monkey_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\giant_squid_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\gorilla_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\grizzly_bear_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\guster_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\hammerhead_shark_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\hummingbird_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\jerboa_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\kangaroo_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\komodo_dragon_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\laviathan_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\leafcutter_anthill_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\lobster_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\maned_wolf_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\mantis_shrimp_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\mimicube_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\mimic_octopus_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\moose_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\mudskipper_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\mungus_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\murmur.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\orca_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\platypus_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\potoo_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\raccoon_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\rain_frog_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\rattlesnake_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\rhinoceros_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\roadrunner_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\rocky_roller_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\seagull_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\seal_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\shoebill_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\skelewag_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\skreecher.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\skunk_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\snow_leopard_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\soul_vulture_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\spectre_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\straddler_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\stradpole_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\sugar_glider_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\sunbird_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\tarantula_hawk_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\tasmanian_devil_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\terrapin_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\tiger_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\toucan_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\triops_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\tusklin_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\underminer.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\void_worm_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\warped_mosco_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs\\warped_toad_spawns.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\artifacts",
+        "isSelected": true
+      },
+      {
+        "path": "config\\artifacts\\client.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\artifacts\\common.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterfortresses",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterfortresses\\forge-1_20",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterfortresses\\forge-1_20\\itemframes.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterfortresses\\forge-1_20\\README.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterfortresses\\README.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterstrongholds",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterstrongholds\\forge-1_20",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterstrongholds\\forge-1_20\\armorstands.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterstrongholds\\forge-1_20\\itemframes.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterstrongholds\\forge-1_20\\ores.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterstrongholds\\forge-1_20\\rareblocks.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterstrongholds\\forge-1_20\\README.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterstrongholds\\README.txt",
+        "isSelected": true
+      },
+      {
+        "path": "config\\biomesoplenty",
+        "isSelected": true
+      },
+      {
+        "path": "config\\biomesoplenty\\biome_toggles.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\biomesoplenty\\gameplay.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\biomesoplenty\\generation.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\biomeswevegone",
+        "isSelected": true
+      },
+      {
+        "path": "config\\biomeswevegone\\mob_spawn.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\biomeswevegone\\trades.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\biomeswevegone\\world_generation.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\corgilib",
+        "isSelected": true
+      },
+      {
+        "path": "config\\corgilib\\announcement_config.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\CoroUtil",
+        "isSelected": true
+      },
+      {
+        "path": "config\\CoroUtil\\General.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\e4mc",
+        "isSelected": true
+      },
+      {
+        "path": "config\\e4mc\\e4mc.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade\\hide-blocks.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade\\hide-entities.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade\\jade.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade\\plugins.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade\\sort-order.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\world",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\world\\server",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\world\\server\\Serveur_Minecraft_baa4a53d",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\world\\server\\Serveur_Minecraft_baa4a53d\\bookmarks.ini",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\blacklist.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\ingredient-list-mod-sort-order.ini",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\ingredient-list-type-sort-order.ini",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\jei-client.ini",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\jei-colors.ini",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\jei-debug.ini",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\jei-mod-id-format.ini",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\recipe-category-sort-order.ini",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\ancient_blaze.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\baby_ender_dragon.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\crab.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\elephant.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\flamingo.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\giraffe.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\koala.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\lion.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\livingthings.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\mantaray.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\monkey.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\nether_knight.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\ostrich.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\owl.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\peacock.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\penguin.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\raccoon.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\seahorse.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\shark.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\shroomie.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\livingthings\\snail.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\pickupnotifier",
+        "isSelected": true
+      },
+      {
+        "path": "config\\pickupnotifier\\pickupnotifier-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\pickupnotifier\\pickupnotifier-server.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sereneseasons",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sereneseasons\\fertility.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sereneseasons\\seasons.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sound_physics_remastered",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sound_physics_remastered\\occlusion.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sound_physics_remastered\\reflectivity.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sound_physics_remastered\\soundphysics.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sound_physics_remastered\\sound_rates.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\worldedit",
+        "isSelected": true
+      },
+      {
+        "path": "config\\worldedit\\worldedit.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\alexsmobs.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ambientsounds-client.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\amendments-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\amendments-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\appleskin-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\aquaculture-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\astikorcarts-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\attributefix.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\bcc-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betteradvancements-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterarcheology-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterbeaconplacement.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterfortresses-forge-1_20.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\bettermineshafts-forge-1_20.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterstrongholds-forge-1_20.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\biomemusic.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\callablehorses-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\capybara-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\carryon-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\carryon-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\charmofundying-server.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\chimes-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\chimes-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\chloride-client.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\christmas_festivity_client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\christmas_festivity_common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\citadel-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\clickadv.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\collective.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\comforts-server.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\corpsecurioscompat-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\create-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\create-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\cupboard.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\curios-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\curios-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\doubledoors.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\dynamiclights.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\elytra-trims.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\embeddium-fingerprint.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\embeddium-mixins.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\embeddium-options.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\enchdesc.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\entityculling.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\extremesoundmuffler-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fallingtree.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\farmersdelight-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\farmersdelight-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ferritecore-mixin.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\flywheel-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fml.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\forge-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\goblintraders-entities.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\harvest_with_ease-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\healingcampfire.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\horseman-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\horseman-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\horse_colors-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jeed-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jeiintegration-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jeresources-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jeresources.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jumpoverfences-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\keybindbundles-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\kiwi-client.yaml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\kiwi-common.yaml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\kleeslabs-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\lootintegrations.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\lootr-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\lootr-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\mantle-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\measurements-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\midnightlib.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\minecolonies-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\minecolonies-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\moonlight-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\moonlight-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\MouseTweaks.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\notenoughanimations.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\paraglider-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\paraglider-player-states.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ping-wheel.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ping-wheel.server.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\polymorph-integrations.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\ponder-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\quark-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\realisticbees.json5",
+        "isSelected": true
+      },
+      {
+        "path": "config\\resourcify.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sophisticatedbackpacks-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sophisticatedcore-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\sophisticatedcore-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\structureessentials.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\structurize-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\supplementaries-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\supplementaries-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\tconstruct-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\tconstruct-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\terrablender.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\trashslot-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\trimseffects-config2.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\twilightforest-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\twilightforest-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\veinmining-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\veinmining-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\veinmining-server.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\watut-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\watut-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\watut-item-arm-adjustments.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\watut-server.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\waystones-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\yukamibackpacktab-client.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\zeta-common.toml",
+        "isSelected": true
+      },
+      {
+        "path": "mods",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\alexsdelight-1.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\alexsmobs-1.22.9.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\AmbientSounds_FORGE_v6.1.11_mc1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\amendments-1.20-2.2.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\amwplushies-forge-1.20.1-4.4.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\animal_feeding_trough-1.1.0+1.20.1-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\appleskin-forge-mc1.20.1-2.5.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\appliedenergistics2-forge-15.4.10.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\appliedschematicannon-1.0.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Aquaculture-1.20.1-2.5.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\aquaculturedelight-1.1.0-forge-1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\architectury-9.2.14-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\artifacts-forge-9.5.16.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\astikorcarts-1.20.1-1.1.8.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\AttributeFix-Forge-1.20.1-21.0.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\baguettelib-1.20.1-Forge-1.1.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\balm-forge-1.20.1-7.3.37-all.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\BetterAdvancements-Forge-1.20.1-0.4.2.25.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\betterarcheology-1.2.1-1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\betterbeaconplacement-1.20.1-3.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\BetterCompatibilityChecker-forge-4.0.8+mc1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\biomemusic-1.20.1-3.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\BiomesOPlenty-forge-1.20.1-19.0.0.96.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\blockui-1.20.1-1.0.194.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Bookshelf-Forge-1.20.1-20.2.13.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\callablehorses-1.20.1-1.3.0.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Capivara.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\carryon-forge-1.20.1-2.1.2.7.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\charmofundying-forge-6.5.0+1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Chimes-v2.0.1-1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\christmasfestivity-1.20.1-1.6.3-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\citadel-2.6.2-1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\cleanswing-1.20-1.8.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\clickadv-1.20.1-3.8.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\cloth-config-11.1.136-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Clumps-forge-1.20.1-12.0.0.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\cobweb-forge-1.20.1-1.0.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\collective-1.20.1-8.11.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\comforts-forge-6.4.0+1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Controlling-forge-1.20.1-12.0.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Corgilib-Forge-1.20.1-4.0.3.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\corpse-forge-1.20.1-1.0.23.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\corpsecurioscompat-1.20.1-Forge-3.1.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\create-1.20.1-6.0.8.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\CreativeCore_FORGE_v2.12.32_mc1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\cupboard-1.20.1-2.7.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\curios-forge-5.14.1+1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\decorative_blocks-forge-1.20.1-4.1.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\DistantHorizons-2.4.5-b-1.20.1-fabric-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\domum_ornamentum-1.20.1-1.0.291-snapshot-universal.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\doubledoors-1.20.1-7.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\dynamiclights-v1.9-mc1.17-1.21.5-mod.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\EasierSleeping-1.20.1-2.1.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\elytratrims-forge-3.5.9+1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\embeddium-0.3.31+mc1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\EnchantmentDescriptions-Forge-1.20.1-17.1.19.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\entityculling-forge-1.9.2-mc1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ExtremeSoundMuffler-3.49.1-forge-1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\FallingTree-1.20.1-4.3.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\farmers-cutting-biomes-o-plenty-1.1.0-1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\farmers-cutting-oh-the-biomes-weve-gone-1.20.1-1.1-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\FarmersDelight-1.20.1-1.2.9.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ferritecore-6.0.1-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Festive_Delight_1.3_Forge_1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ForgePlaceholderAPI-Forge-2.0.5-1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\framework-forge-1.20.1-0.7.15.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\fusion-1.2.11a-forge-mc1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\gamemenumodoption-mc1.20.1-2.2.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\geckolib-forge-1.20.1-4.8.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\GlitchCore-forge-1.20.1-0.0.1.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\goblintraders-forge-1.20.1-1.11.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\guideme-20.1.14.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\harvest-with-ease-forge-1.20.1-9.4.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\healingcampfire-1.20.1-6.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Hearths v1.0.5.mod.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\horseman-1.20.1-1.3.14-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ironchest-1.20.1-14.4.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Jade-1.20.1-Forge-11.13.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\JadeAddons-1.20.1-Forge-5.5.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\JadeColonies-1.20.1-1.4.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\jeed-1.20-2.2.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\jei-1.20.1-forge-15.20.0.112.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\jeiintegration_1.20.1-10.0.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\journeymap-1.20.1-5.10.3-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\jumpoverfences-forge-1.20.1-1.3.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\jupkkeveinminer1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\JustEnoughResources-1.20.1-1.4.0.247.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\keybindbundles-1.20.1-1.1.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Kiwi-1.20.1-Forge-11.9.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\kleeslabs-forge-1.20.1-15.0.9.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\kotlinforforge-4.11.0-all.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\livingthings-forge-1.20.1-2.3.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\lootintegrations-1.20.1-4.7.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\lootintegrations_yungs-1.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\lootr-forge-1.20-0.7.35.93.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Mantle-1.20.1-1.11.79.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\mavapi-1.1.4-mc1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\mavm-1.2.6-mc1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\mcw-mcwpaths-1.1.1-mc1.20.1forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\mcw-trapdoors-1.1.4-mc1.20.1forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Measurements-forge-1.20.1-2.0.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\midnightlib-forge-1.4.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\minecolonies-1.20.1-1.1.1071-snapshot.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\moonlight-1.20-2.16.15-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\moremobvariants-forge+1.20.1-1.3.0.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\MouseTweaks-forge-mc1.20.1-2.25.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\multipiston-1.20-1.2.43-RELEASE.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\NekosEnchantedBooks-1.19.3-2.0.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\netherportalfix-forge-1.20-13.0.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\nethersdelight-1.20.1-4.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\notenoughanimations-forge-1.10.6-mc1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\oceansdelight-1.0.2-1.20.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\oculus-flywheel-compat-forge1.20.1+1.1.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\oculus-mc1.20.1-1.8.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Oh-The-Biomes-Weve-Gone-Forge-1.6.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Oh-The-Trees-Youll-Grow-forge-1.20.1-1.4.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Paraglider-forge-20.1.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\PickUpNotifier-v8.0.0-1.20.1-Forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Ping-Wheel-1.11.1-forge-1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\polymorph-forge-0.49.10+1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\PuzzlesLib-v8.1.33-1.20.1-Forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Quark-4.0-462.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\realisticbees-1.20.1-4.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\realistic_horse_genetics-1.20.1-13.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\rebind_narrator-1.20.1-forge-2025.09.11.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Resourcify (1.20.1-forge)-1.7.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Searchables-forge-1.20.1-1.0.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\SelectablePainting-1.20.1-2.0.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\SereneSeasons-forge-1.20.1-9.1.0.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\sophisticatedbackpacks-1.20.1-3.24.10.1404.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\sophisticatedcore-1.20.1-1.2.105.1230.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\stackrefill-1.20.1-4.9.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\storageracks-1.20.1-1.9.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Structory_1.20.x_v1.3.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\structureessentials-1.20.1-4.8.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\structurize-1.20.1-1.0.784-snapshot.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\stylecolonies-1.20.1-1.15.39.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\supermartijn642configlib-1.1.8-forge-mc1.20.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\supermartijn642corelib-1.1.18-forge-mc1.20.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\supplementaries-1.20-3.1.41.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\TConstruct-1.20.1-3.10.2.92.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\TerraBlender-forge-1.20.1-3.0.1.10.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\towntalk-1.20.1-1.1.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\trashslot-forge-1.20-15.1.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\trimeffects-forge-mc1.20-2.1.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\twilightforest-1.20.1-4.3.2508-universal.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\u_team_core-forge-1.20.1-5.1.4.382.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\waystones-forge-1.20.1-14.1.17.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\worldedit-mod-7.2.15.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\xptome-1.20.1-2.2.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\yukamibackpacktab-1.20.1-1.1.1-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\YungsApi-1.20-Forge-4.0.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\YungsBetterMineshafts-1.20-Forge-4.0.4.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\YungsBetterNetherFortresses-1.20-Forge-2.0.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\YungsBetterStrongholds-1.20-Forge-4.0.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Zeta-1.0-30.jar",
+        "isSelected": true
+      },
+      {
+        "path": "resourcepacks",
+        "isSelected": true
+      },
+      {
+        "path": "resourcepacks\\Better-Leaves-9.5.zip",
+        "isSelected": true
+      },
+      {
+        "path": "resourcepacks\\Mizuno Better Leaves.zip",
+        "isSelected": true
+      },
+      {
+        "path": "resourcepacks\\Mizunos 16 Craft JE_1.20.4-1.0_230105.zip",
+        "isSelected": true
+      },
+      {
+        "path": "resourcepacks\\Modern Mizuno's v0.4.2.zip",
+        "isSelected": true
+      },
+      {
+        "path": "resourcepacks\\Quark Programmer Art.zip",
+        "isSelected": true
+      },
+      {
+        "path": "resourcepacks\\R_DO__AD_1.4.zip",
+        "isSelected": true
+      },
+      {
+        "path": "resourcepacks\\§lVanilla 3D.zip",
+        "isSelected": true
+      },
+      {
+        "path": ".curseclient",
+        "isSelected": false
+      },
+      {
+        "path": "minecraftinstance.json",
+        "isSelected": false
+      },
+      {
+        "path": "user-prefs.json",
+        "isSelected": false
+      }
+    ]
+  }
+}
